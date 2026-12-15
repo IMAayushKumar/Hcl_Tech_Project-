@@ -1,0 +1,16 @@
+supplier_id,supplier_name,region,city,avg_lead_time_days,lead_time_std_days,reliability_score
+SUP-001,Apex Supply Co 01,North,Gurugram,4,2.42,0.952
+SUP-002,Apex Supply Co 02,South,Chennai,14,3.38,0.799
+SUP-003,Apex Supply Co 03,East,Bhubaneswar,10,3.62,0.937
+SUP-004,Apex Supply Co 04,West,Pune,17,1.27,0.87
+SUP-005,Apex Supply Co 05,North,Gurugram,10,4.23,0.909
+SUP-006,Apex Supply Co 06,South,Chennai,8,3.84,0.869
+SUP-007,Apex Supply Co 07,East,Bhubaneswar,9,2.85,0.793
+SUP-008,Apex Supply Co 08,West,Pune,6,3.86,0.906
+SUP-009,Apex Supply Co 09,North,Gurugram,5,2.11,0.974
+SUP-010,Apex Supply Co 10,South,Chennai,14,4.1,0.936
+SUP-011,Apex Supply Co 11,East,Bhubaneswar,14,2.53,0.789
+SUP-012,Apex Supply Co 12,West,Pune,5,1.37,0.917
+SUP-013,Apex Supply Co 13,North,Gurugram,16,4.38,0.845
+SUP-014,Apex Supply Co 14,South,Chennai,14,2.17,0.874
+SUP-015,Apex Supply Co 15,East,Bhubaneswar,14,1.28,0.875

@@ -1,0 +1,87 @@
+// ============================================================================
+// dax_measures.dax
+// Power BI DAX Measures for Inventory & Stock-Out Analysis (Project #25)
+// ============================================================================
+
+// --- Core Sales & Revenue KPIs ---
+Total Net Revenue =
+SUM ( fact_daily_sales[net_revenue] )
+
+Total Gross Revenue =
+SUM ( fact_daily_sales[gross_revenue] )
+
+Total Orders =
+DISTINCTCOUNT ( fact_daily_sales[sale_id] )
+
+Total Units Sold =
+SUM ( fact_daily_sales[units_sold] )
+
+Average Order Value =
+DIVIDE ( [Total Net Revenue], [Total Orders], 0 )
+
+Previous Month Revenue =
+CALCULATE (
+    [Total Net Revenue],
+    DATEADD ( DimDate[Date], -1, MONTH )
+)
+
+Revenue Growth % =
+VAR PrevRev = [Previous Month Revenue]
+RETURN
+    DIVIDE ( [Total Net Revenue] - PrevRev, PrevRev, BLANK () )
+
+Top Product Revenue =
+MAXX (
+    VALUES ( dim_products[product_id] ),
+    [Total Net Revenue]
+)
+
+// --- Inventory & Stock-Out KPIs ---
+Total Inventory Value =
+SUM ( mart_inventory_rop[inventory_value] )
+
+Total On Hand Units =
+SUM ( mart_inventory_rop[on_hand_qty] )
+
+SKU Warehouse Pairs =
+COUNTROWS ( mart_inventory_rop )
+
+Stock Out Count =
+CALCULATE (
+    COUNTROWS ( mart_inventory_rop ),
+    mart_inventory_rop[is_stock_out] = 1
+)
+
+Below ROP Count =
+CALCULATE (
+    COUNTROWS ( mart_inventory_rop ),
+    mart_inventory_rop[is_below_rop] = 1
+)
+
+Stock Out Rate % =
+DIVIDE ( [Stock Out Count], [SKU Warehouse Pairs], 0 )
+
+Avg Stock Cover Days =
+CALCULATE (
+    AVERAGE ( mart_inventory_rop[stock_cover_days] ),
+    mart_inventory_rop[is_zero_sales] = 0
+)
+
+Daily Revenue at Risk =
+SUM ( mart_inventory_rop[daily_revenue_at_risk] )
+
+Dead Stock Capital =
+CALCULATE (
+    SUM ( mart_inventory_rop[inventory_value] ),
+    mart_inventory_rop[stock_status] = "DEAD_STOCK"
+)
+
+Suggested Replenishment Units =
+SUM ( mart_inventory_rop[suggested_order_qty] )
+
+// --- Supplier & Lead-Time KPIs ---
+Supplier OTIF % =
+AVERAGE ( fact_purchase_orders[otif_flag] )
+
+Avg Actual Lead Time (Days) =
+AVERAGE ( fact_purchase_orders[actual_lead_time_days] )

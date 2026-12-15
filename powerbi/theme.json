@@ -1,0 +1,17 @@
+{
+  "name": "Inventory Stock-Out Corporate Theme",
+  "dataColors": [
+    "#1F4E78",
+    "#2CA02C",
+    "#FF7F0E",
+    "#D62728",
+    "#17BECF",
+    "#7F7F7F"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#1E293B",
+  "tableAccent": "#1F4E78",
+  "good": "#2CA02C",
+  "neutral": "#FF7F0E",
+  "bad": "#D62728"
+}

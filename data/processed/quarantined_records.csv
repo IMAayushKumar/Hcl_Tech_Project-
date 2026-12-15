@@ -1,0 +1,21 @@
+sale_id,product_id,warehouse_id,units_sold,source_table,reason,on_hand_qty
+SAL-003979,PRD-0110,WH-W01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-004043,PRD-0027,WH-N01,-3.0,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-008811,PRD-0087,WH-E01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-009120,PRD-0029,WH-E01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-009595,PRD-0107,WH-E01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-011419,PRD-0071,WH-W01,-3.0,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-012916,PRD-0046,WH-S01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-013926,PRD-0005,WH-E01,-3.0,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-014979,PRD-0006,WH-S01,-3.0,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-015837,PRD-0025,WH-S01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-017334,PRD-0077,WH-S01,-3.0,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-017615,PRD-0076,WH-E01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+SAL-018187,PRD-0096,WH-S01,,daily_sales,"Invalid date, null units_sold, or non-positive units_sold",
+,PRD-0004,,,inventory_snapshots,Missing warehouse_id,0.0
+,PRD-0025,,,inventory_snapshots,Missing warehouse_id,0.0
+,PRD-0078,,,inventory_snapshots,Missing warehouse_id,1.0
+,PRD-0002,WH-S01,,inventory_snapshots,Negative on_hand_qty clamped to 0,-12.0
+,PRD-0011,WH-E01,,inventory_snapshots,Negative on_hand_qty clamped to 0,-5.0
+,PRD-0030,WH-E01,,inventory_snapshots,Negative on_hand_qty clamped to 0,-1.0
+,PRD-0063,WH-E01,,inventory_snapshots,Negative on_hand_qty clamped to 0,-24.0

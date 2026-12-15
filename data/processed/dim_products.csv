@@ -1,0 +1,121 @@
+product_id,sku_code,product_name,category,sub_category,supplier_id,unit_cost,unit_price,reorder_cost,holding_cost_rate
+PRD-0001,SKU-ELE-0001,Wireless Earbuds V1,Electronics,Wireless Earbuds,SUP-003,44.32,73.21,36.86,0.26
+PRD-0002,SKU-ELE-0002,USB-C Hub V1,Electronics,USB-C Hub,SUP-012,127.4,183.13,55.24,0.2
+PRD-0003,SKU-ELE-0003,Smart Watch V1,Electronics,Smart Watch,SUP-013,55.1,91.44,21.99,0.18
+PRD-0004,SKU-ELE-0004,Power Bank V1,Electronics,Power Bank,SUP-012,5.79,9.97,50.26,0.25
+PRD-0005,SKU-ELE-0005,Bluetooth Speaker V1,Electronics,Bluetooth Speaker,SUP-010,85.04,135.32,21.99,0.16
+PRD-0006,SKU-ELE-0006,Wireless Earbuds V2,Electronics,Wireless Earbuds,SUP-013,121.8,186.68,53.25,0.23
+PRD-0007,SKU-ELE-0007,USB-C Hub V2,Electronics,USB-C Hub,SUP-009,101.65,161.17,30.2,0.15
+PRD-0008,SKU-ELE-0008,Smart Watch V2,Electronics,Smart Watch,SUP-005,81.14,111.87,57.67,0.18
+PRD-0009,SKU-ELE-0009,Power Bank V2,Electronics,Power Bank,SUP-007,14.73,20.9,29.68,0.24
+PRD-0010,SKU-ELE-0010,Bluetooth Speaker V2,Electronics,Bluetooth Speaker,SUP-015,102.26,175.92,35.32,0.26
+PRD-0011,SKU-ELE-0011,Wireless Earbuds V3,Electronics,Wireless Earbuds,SUP-010,33.8,42.71,19.5,0.24
+PRD-0012,SKU-ELE-0012,USB-C Hub V3,Electronics,USB-C Hub,SUP-014,85.56,115.23,22.62,0.24
+PRD-0013,SKU-ELE-0013,Smart Watch V3,Electronics,Smart Watch,SUP-008,82.8,122.43,30.08,0.23
+PRD-0014,SKU-ELE-0014,Power Bank V3,Electronics,Power Bank,SUP-006,68.0,88.58,63.09,0.27
+PRD-0015,SKU-ELE-0015,Bluetooth Speaker V3,Electronics,Bluetooth Speaker,SUP-002,127.3,179.43,63.46,0.25
+PRD-0016,SKU-ELE-0016,Wireless Earbuds V4,Electronics,Wireless Earbuds,SUP-012,130.31,198.02,19.82,0.27
+PRD-0017,SKU-ELE-0017,USB-C Hub V4,Electronics,USB-C Hub,SUP-005,84.49,115.87,30.3,0.23
+PRD-0018,SKU-ELE-0018,Smart Watch V4,Electronics,Smart Watch,SUP-001,35.52,62.66,50.97,0.21
+PRD-0019,SKU-ELE-0019,Power Bank V4,Electronics,Power Bank,SUP-012,114.59,183.4,47.49,0.16
+PRD-0020,SKU-ELE-0020,Bluetooth Speaker V4,Electronics,Bluetooth Speaker,SUP-003,77.47,98.77,31.49,0.17
+PRD-0021,SKU-ELE-0021,Wireless Earbuds V5,Electronics,Wireless Earbuds,SUP-008,22.65,36.3,23.53,0.27
+PRD-0022,SKU-ELE-0022,USB-C Hub V5,Electronics,USB-C Hub,SUP-010,106.48,155.26,16.14,0.27
+PRD-0023,SKU-ELE-0023,Smart Watch V5,Electronics,Smart Watch,SUP-009,89.14,153.29,19.14,0.21
+PRD-0024,SKU-ELE-0024,Power Bank V5,Electronics,Power Bank,SUP-003,90.62,164.27,38.67,0.18
+PRD-0025,SKU-APP-0025,Cotton T-Shirt V1,Apparel,Cotton T-Shirt,SUP-009,62.69,97.95,36.95,0.15
+PRD-0026,SKU-APP-0026,Denim Jeans V1,Apparel,Denim Jeans,SUP-009,149.51,267.28,42.7,0.16
+PRD-0027,SKU-APP-0027,Running Shoes V1,Apparel,Running Shoes,SUP-003,122.48,173.77,47.97,0.24
+PRD-0028,SKU-APP-0028,Winter Jacket V1,Apparel,Winter Jacket,SUP-010,139.4,183.26,26.51,0.15
+PRD-0029,SKU-APP-0029,Polo Shirt V1,Apparel,Polo Shirt,SUP-014,101.88,150.02,56.49,0.26
+PRD-0030,SKU-APP-0030,Cotton T-Shirt V2,Apparel,Cotton T-Shirt,SUP-010,60.16,109.6,40.75,0.18
+PRD-0031,SKU-APP-0031,Denim Jeans V2,Apparel,Denim Jeans,SUP-005,168.78,227.64,17.25,0.21
+PRD-0032,SKU-APP-0032,Running Shoes V2,Apparel,Running Shoes,SUP-002,178.66,318.91,59.54,0.27
+PRD-0033,SKU-APP-0033,Winter Jacket V2,Apparel,Winter Jacket,SUP-012,95.56,137.56,53.6,0.24
+PRD-0034,SKU-APP-0034,Polo Shirt V2,Apparel,Polo Shirt,SUP-012,70.08,91.57,28.12,0.27
+PRD-0035,SKU-APP-0035,Cotton T-Shirt V3,Apparel,Cotton T-Shirt,SUP-012,46.79,61.93,56.56,0.17
+PRD-0036,SKU-APP-0036,Denim Jeans V3,Apparel,Denim Jeans,SUP-011,35.96,57.88,24.82,0.19
+PRD-0037,SKU-APP-0037,Running Shoes V3,Apparel,Running Shoes,SUP-014,140.93,258.34,40.04,0.17
+PRD-0038,SKU-APP-0038,Winter Jacket V3,Apparel,Winter Jacket,SUP-005,6.95,9.65,48.88,0.17
+PRD-0039,SKU-APP-0039,Polo Shirt V3,Apparel,Polo Shirt,SUP-002,93.36,155.59,44.06,0.18
+PRD-0040,SKU-APP-0040,Cotton T-Shirt V4,Apparel,Cotton T-Shirt,SUP-002,145.62,244.53,21.55,0.17
+PRD-0041,SKU-APP-0041,Denim Jeans V4,Apparel,Denim Jeans,SUP-012,167.29,249.02,30.05,0.21
+PRD-0042,SKU-APP-0042,Running Shoes V4,Apparel,Running Shoes,SUP-008,120.83,220.32,61.24,0.15
+PRD-0043,SKU-APP-0043,Winter Jacket V4,Apparel,Winter Jacket,SUP-005,101.94,166.2,20.29,0.17
+PRD-0044,SKU-APP-0044,Polo Shirt V4,Apparel,Polo Shirt,SUP-003,78.05,142.81,61.65,0.25
+PRD-0045,SKU-APP-0045,Cotton T-Shirt V5,Apparel,Cotton T-Shirt,SUP-009,86.53,148.91,15.89,0.16
+PRD-0046,SKU-APP-0046,Denim Jeans V5,Apparel,Denim Jeans,SUP-007,150.06,259.32,41.54,0.23
+PRD-0047,SKU-APP-0047,Running Shoes V5,Apparel,Running Shoes,SUP-004,156.79,252.72,35.63,0.2
+PRD-0048,SKU-APP-0048,Winter Jacket V5,Apparel,Winter Jacket,SUP-015,79.24,130.05,37.69,0.18
+PRD-0049,SKU-HOM-0049,Air Fryer V1,Home & Kitchen,Air Fryer,SUP-014,46.03,78.14,55.83,0.16
+PRD-0050,SKU-HOM-0050,Coffee Maker V1,Home & Kitchen,Coffee Maker,SUP-006,16.18,26.0,56.23,0.19
+PRD-0051,SKU-HOM-0051,Nonstick Pan V1,Home & Kitchen,Nonstick Pan,SUP-003,29.75,53.63,23.28,0.19
+PRD-0052,SKU-HOM-0052,Water Purifier Filter V1,Home & Kitchen,Water Purifier Filter,SUP-009,31.46,41.5,17.77,0.17
+PRD-0053,SKU-HOM-0053,LED Desk Lamp V1,Home & Kitchen,LED Desk Lamp,SUP-001,13.87,22.26,49.04,0.2
+PRD-0054,SKU-HOM-0054,Air Fryer V2,Home & Kitchen,Air Fryer,SUP-012,60.31,93.64,57.56,0.16
+PRD-0055,SKU-HOM-0055,Coffee Maker V2,Home & Kitchen,Coffee Maker,SUP-014,36.35,50.6,27.47,0.22
+PRD-0056,SKU-HOM-0056,Nonstick Pan V2,Home & Kitchen,Nonstick Pan,SUP-001,77.55,99.23,41.19,0.16
+PRD-0057,SKU-HOM-0057,Water Purifier Filter V2,Home & Kitchen,Water Purifier Filter,SUP-006,150.77,193.16,61.24,0.16
+PRD-0058,SKU-HOM-0058,LED Desk Lamp V2,Home & Kitchen,LED Desk Lamp,SUP-004,152.55,273.31,55.1,0.25
+PRD-0059,SKU-HOM-0059,Air Fryer V3,Home & Kitchen,Air Fryer,SUP-015,117.26,201.38,21.73,0.22
+PRD-0060,SKU-HOM-0060,Coffee Maker V3,Home & Kitchen,Coffee Maker,SUP-013,94.75,167.19,34.25,0.23
+PRD-0061,SKU-HOM-0061,Nonstick Pan V3,Home & Kitchen,Nonstick Pan,SUP-007,51.26,68.37,38.89,0.2
+PRD-0062,SKU-HOM-0062,Water Purifier Filter V3,Home & Kitchen,Water Purifier Filter,SUP-008,45.32,66.64,31.37,0.2
+PRD-0063,SKU-HOM-0063,LED Desk Lamp V3,Home & Kitchen,LED Desk Lamp,SUP-006,124.85,178.3,62.44,0.27
+PRD-0064,SKU-HOM-0064,Air Fryer V4,Home & Kitchen,Air Fryer,SUP-007,88.9,128.64,57.43,0.23
+PRD-0065,SKU-HOM-0065,Coffee Maker V4,Home & Kitchen,Coffee Maker,SUP-009,145.67,228.65,46.65,0.19
+PRD-0066,SKU-HOM-0066,Nonstick Pan V4,Home & Kitchen,Nonstick Pan,SUP-009,133.47,183.05,58.04,0.17
+PRD-0067,SKU-HOM-0067,Water Purifier Filter V4,Home & Kitchen,Water Purifier Filter,SUP-011,112.32,146.81,51.29,0.16
+PRD-0068,SKU-HOM-0068,LED Desk Lamp V4,Home & Kitchen,LED Desk Lamp,SUP-015,168.76,224.86,55.04,0.23
+PRD-0069,SKU-HOM-0069,Air Fryer V5,Home & Kitchen,Air Fryer,SUP-015,141.85,244.98,62.3,0.18
+PRD-0070,SKU-HOM-0070,Coffee Maker V5,Home & Kitchen,Coffee Maker,SUP-008,108.06,141.24,23.56,0.22
+PRD-0071,SKU-HOM-0071,Nonstick Pan V5,Home & Kitchen,Nonstick Pan,SUP-010,104.96,160.55,41.13,0.25
+PRD-0072,SKU-HOM-0072,Water Purifier Filter V5,Home & Kitchen,Water Purifier Filter,SUP-004,144.77,223.71,61.56,0.17
+PRD-0073,SKU-FMC-0073,Organic Oats V1,FMCG & Groceries,Organic Oats,SUP-009,25.05,32.63,47.89,0.2
+PRD-0074,SKU-FMC-0074,Cold Brew Pack V1,FMCG & Groceries,Cold Brew Pack,SUP-011,140.39,232.03,59.92,0.25
+PRD-0075,SKU-FMC-0075,Olive Oil 1L V1,FMCG & Groceries,Olive Oil 1L,SUP-006,51.98,76.33,30.72,0.17
+PRD-0076,SKU-FMC-0076,Green Tea Box V1,FMCG & Groceries,Green Tea Box,SUP-009,30.44,55.15,34.17,0.24
+PRD-0077,SKU-FMC-0077,Protein Bar Box V1,FMCG & Groceries,Protein Bar Box,SUP-007,101.55,183.98,54.02,0.21
+PRD-0078,SKU-FMC-0078,Organic Oats V2,FMCG & Groceries,Organic Oats,SUP-001,70.55,129.95,62.56,0.17
+PRD-0079,SKU-FMC-0079,Cold Brew Pack V2,FMCG & Groceries,Cold Brew Pack,SUP-011,153.77,250.99,21.1,0.23
+PRD-0080,SKU-FMC-0080,Olive Oil 1L V2,FMCG & Groceries,Olive Oil 1L,SUP-002,124.91,157.06,56.27,0.19
+PRD-0081,SKU-FMC-0081,Green Tea Box V2,FMCG & Groceries,Green Tea Box,SUP-007,84.98,128.78,30.1,0.27
+PRD-0082,SKU-FMC-0082,Protein Bar Box V2,FMCG & Groceries,Protein Bar Box,SUP-006,141.62,186.42,58.96,0.19
+PRD-0083,SKU-FMC-0083,Organic Oats V3,FMCG & Groceries,Organic Oats,SUP-015,151.38,198.89,64.96,0.24
+PRD-0084,SKU-FMC-0084,Cold Brew Pack V3,FMCG & Groceries,Cold Brew Pack,SUP-011,118.6,154.69,16.45,0.18
+PRD-0085,SKU-FMC-0085,Olive Oil 1L V3,FMCG & Groceries,Olive Oil 1L,SUP-014,29.6,50.8,24.91,0.27
+PRD-0086,SKU-FMC-0086,Green Tea Box V3,FMCG & Groceries,Green Tea Box,SUP-001,119.68,152.2,17.58,0.23
+PRD-0087,SKU-FMC-0087,Protein Bar Box V3,FMCG & Groceries,Protein Bar Box,SUP-001,145.16,202.23,57.47,0.16
+PRD-0088,SKU-FMC-0088,Organic Oats V4,FMCG & Groceries,Organic Oats,SUP-002,145.07,262.09,49.91,0.26
+PRD-0089,SKU-FMC-0089,Cold Brew Pack V4,FMCG & Groceries,Cold Brew Pack,SUP-012,11.55,15.84,21.25,0.22
+PRD-0090,SKU-FMC-0090,Olive Oil 1L V4,FMCG & Groceries,Olive Oil 1L,SUP-002,135.28,220.24,22.76,0.25
+PRD-0091,SKU-FMC-0091,Green Tea Box V4,FMCG & Groceries,Green Tea Box,SUP-013,38.38,54.21,50.5,0.28
+PRD-0092,SKU-FMC-0092,Protein Bar Box V4,FMCG & Groceries,Protein Bar Box,SUP-002,111.83,143.44,17.12,0.26
+PRD-0093,SKU-FMC-0093,Organic Oats V5,FMCG & Groceries,Organic Oats,SUP-010,129.03,174.69,19.59,0.17
+PRD-0094,SKU-FMC-0094,Cold Brew Pack V5,FMCG & Groceries,Cold Brew Pack,SUP-009,176.49,269.17,46.82,0.22
+PRD-0095,SKU-FMC-0095,Olive Oil 1L V5,FMCG & Groceries,Olive Oil 1L,SUP-012,29.97,54.47,30.07,0.23
+PRD-0096,SKU-FMC-0096,Green Tea Box V5,FMCG & Groceries,Green Tea Box,SUP-007,127.31,208.73,22.42,0.22
+PRD-0097,SKU-HEA-0097,Vitamin D3 V1,Health & Personal Care,Vitamin D3,SUP-015,75.41,115.72,20.96,0.17
+PRD-0098,SKU-HEA-0098,Sunscreen SPF50 V1,Health & Personal Care,Sunscreen SPF50,SUP-010,53.3,76.37,45.55,0.23
+PRD-0099,SKU-HEA-0099,Electric Toothbrush V1,Health & Personal Care,Electric Toothbrush,SUP-007,76.77,114.79,25.88,0.23
+PRD-0100,SKU-HEA-0100,Face Serum V1,Health & Personal Care,Face Serum,SUP-005,60.14,76.48,38.71,0.18
+PRD-0101,SKU-HEA-0101,Hand Sanitizer V1,Health & Personal Care,Hand Sanitizer,SUP-007,104.97,166.85,50.1,0.23
+PRD-0102,SKU-HEA-0102,Vitamin D3 V2,Health & Personal Care,Vitamin D3,SUP-004,119.0,171.33,42.46,0.21
+PRD-0103,SKU-HEA-0103,Sunscreen SPF50 V2,Health & Personal Care,Sunscreen SPF50,SUP-012,114.37,167.71,40.64,0.25
+PRD-0104,SKU-HEA-0104,Electric Toothbrush V2,Health & Personal Care,Electric Toothbrush,SUP-013,160.06,288.53,41.01,0.25
+PRD-0105,SKU-HEA-0105,Face Serum V2,Health & Personal Care,Face Serum,SUP-008,59.69,104.6,39.71,0.17
+PRD-0106,SKU-HEA-0106,Hand Sanitizer V2,Health & Personal Care,Hand Sanitizer,SUP-013,17.15,30.1,29.03,0.19
+PRD-0107,SKU-HEA-0107,Vitamin D3 V3,Health & Personal Care,Vitamin D3,SUP-001,34.86,50.14,52.13,0.15
+PRD-0108,SKU-HEA-0108,Sunscreen SPF50 V3,Health & Personal Care,Sunscreen SPF50,SUP-007,149.67,264.01,22.68,0.23
+PRD-0109,SKU-HEA-0109,Electric Toothbrush V3,Health & Personal Care,Electric Toothbrush,SUP-006,25.5,37.46,62.92,0.28
+PRD-0110,SKU-HEA-0110,Face Serum V3,Health & Personal Care,Face Serum,SUP-012,140.0,201.12,50.27,0.2
+PRD-0111,SKU-HEA-0111,Hand Sanitizer V3,Health & Personal Care,Hand Sanitizer,SUP-011,116.98,146.98,25.45,0.22
+PRD-0112,SKU-HEA-0112,Vitamin D3 V4,Health & Personal Care,Vitamin D3,SUP-007,33.24,44.86,64.46,0.22
+PRD-0113,SKU-HEA-0113,Sunscreen SPF50 V4,Health & Personal Care,Sunscreen SPF50,SUP-013,151.76,279.87,22.08,0.21
+PRD-0114,SKU-HEA-0114,Electric Toothbrush V4,Health & Personal Care,Electric Toothbrush,SUP-013,73.4,95.28,36.69,0.21
+PRD-0115,SKU-HEA-0115,Face Serum V4,Health & Personal Care,Face Serum,SUP-012,30.94,42.03,60.36,0.16
+PRD-0116,SKU-HEA-0116,Hand Sanitizer V4,Health & Personal Care,Hand Sanitizer,SUP-003,45.37,64.66,44.32,0.21
+PRD-0117,SKU-HEA-0117,Vitamin D3 V5,Health & Personal Care,Vitamin D3,SUP-008,19.26,26.89,57.18,0.23
+PRD-0118,SKU-HEA-0118,Sunscreen SPF50 V5,Health & Personal Care,Sunscreen SPF50,SUP-012,118.43,195.66,17.91,0.2
+PRD-0119,SKU-HEA-0119,Electric Toothbrush V5,Health & Personal Care,Electric Toothbrush,SUP-012,99.19,144.13,57.22,0.21
+PRD-0120,SKU-HEA-0120,Face Serum V5,Health & Personal Care,Face Serum,SUP-006,139.39,245.49,60.48,0.23

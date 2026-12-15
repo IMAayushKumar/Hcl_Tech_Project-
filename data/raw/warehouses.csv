@@ -1,0 +1,5 @@
+warehouse_id,warehouse_name,region,city,capacity_units
+WH-N01,North Central Hub,North,Delhi NCR,120000
+WH-S01,South Logistics Park,South,Bengaluru,110000
+WH-E01,East Distribution Center,East,Kolkata,85000
+WH-W01,West Fulfillment Center,West,Mumbai,130000

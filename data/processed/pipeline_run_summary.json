@@ -1,0 +1,26 @@
+{
+  "cleaning": {
+    "raw_sales_rows": 20087,
+    "dedup_sales_rows": 20075,
+    "clean_sales_rows": 20062,
+    "dropped_sales_rows": 25,
+    "raw_inventory_rows": 485,
+    "clean_inventory_rows": 477,
+    "negative_stock_corrected": 4,
+    "clean_po_rows": 900,
+    "quarantined_rows": 20
+  },
+  "reconciliation": {
+    "sql_sales_rows": 20062,
+    "sql_total_units_sold": 87290,
+    "sql_total_net_revenue": 11502420.48,
+    "sql_inv_rows": 477,
+    "sql_total_on_hand_qty": 7103,
+    "sql_total_inventory_value": 593282.91,
+    "sql_stockout_count": 58,
+    "sql_below_rop_count": 293,
+    "sql_po_rows": 900,
+    "sql_avg_actual_lt": 9.8567,
+    "sql_otif_pct": 54.22
+  }
+}
